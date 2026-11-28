@@ -1,0 +1,16 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# Saved R environments (large, regenerable)
+Environment(s)/
+*.RData
+# Raw BACI trade flows (~500 MB): download from CEPII, see README
+Data/BACI/BACI_HS92_Y*.csv
+# Third-party literature (copyrighted)
+Sources/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
