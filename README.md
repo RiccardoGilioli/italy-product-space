@@ -4,6 +4,8 @@ Does expanding Italy's export basket towards *related* products make the country
 
 Final project for *Data, Information & Society: Networks and social media* (Ca' Foscari International College, a.y. 2024/25). The full paper is [`paper-italy-product-space.pdf`](paper-italy-product-space.pdf).
 
+> 🎤 The paper was selected for presentation at the **International Conference of Undergraduate Research (ICUR) 2025**, University of Warwick, 18–19 June 2025.
+
 ## Summary
 
 - **Data:** 2022 export values for every country across 1,218 product classes (HS92, 4-digit), taken from CEPII's BACI database.
